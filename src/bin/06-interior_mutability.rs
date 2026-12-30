@@ -9,5 +9,5 @@ use std::sync::Arc;
 // UnsafeCell
 
 fn main() {
-    todo!();
+    let cell = Cell::new();
 }
